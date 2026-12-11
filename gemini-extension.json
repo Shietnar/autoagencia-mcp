@@ -1,0 +1,11 @@
+{
+  "name": "autoagencia",
+  "version": "1.0.0",
+  "description": "AutoAgency: your whole business, run by AI. Work the CRM, ad results, customer conversations, invoices and approvals from Gemini CLI.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "autoagencia": {
+      "httpUrl": "https://autoagencia.io/api/public/mcp"
+    }
+  }
+}
