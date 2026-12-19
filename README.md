@@ -22,6 +22,12 @@ claude mcp add --transport http autoagencia https://autoagencia.io/api/public/mc
 gemini extensions install https://github.com/Shietnar/autoagencia-mcp
 ```
 
+**Antigravity**
+```
+agy plugin install https://github.com/Shietnar/autoagencia-mcp
+```
+Then open the plugin and sign in with your AutoAgency account when asked.
+
 **Cursor** — add to `.cursor/mcp.json`:
 ```json
 { "mcpServers": { "autoagencia": { "url": "https://autoagencia.io/api/public/mcp" } } }

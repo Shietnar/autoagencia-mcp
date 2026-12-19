@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "autoagency": {
+      "serverUrl": "https://autoagencia.io/api/public/mcp"
+    }
+  }
+}

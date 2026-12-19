@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "autoagency",
+  "displayName": "AutoAgency",
+  "version": "1.0.0",
+  "description": "AutoAgency runs your business with AI: CRM, ad results (Google, Meta, TikTok), customer conversations, Brazilian invoices and approvals.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What needs my decision in AutoAgency today?",
+    "How did my Google and Meta ads perform this month, and which contacts came from an ad?",
+    "List CRM opportunities with no activity in the last 7 days"
+  ],
+  "author": {
+    "name": "AutoAgencia",
+    "email": "suporte@autoagencia.io",
+    "url": "https://autoagencia.io/?lng=en"
+  },
+  "homepage": "https://autoagencia.io/developers",
+  "repository": "https://github.com/Shietnar/autoagencia-mcp",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "ads",
+    "google-ads",
+    "meta-ads",
+    "tiktok-ads",
+    "whatsapp",
+    "invoices",
+    "marketing",
+    "sales",
+    "mcp",
+    "brazil"
+  ]
+}
